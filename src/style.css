@@ -1,0 +1,21 @@
+a {
+  outline: none;
+}
+
+@import 'tailwindcss';
+
+
+#container {
+  @apply max-w-300 mx-auto
+}
+
+#bg-image {
+  background-image: url('./images/images/bg-curve-desktop.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#bg-image * {
+  scroll-behavior: smooth;
+}
